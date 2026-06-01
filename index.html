@@ -4,15 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech Burger</title>
+    <title>Hamburgueria da Ju</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
-        <h1> Tech Burger</h1>
-
+        <h1>Hamburgueria da Ju</h1>
     </header>
 
     <main>
@@ -21,59 +20,70 @@
             <h2>Cardápio</h2>
 
             <div class="produtos">
+
                 <div class="card">
                     <h3>X-Burger</h3>
-                    <button onclick="fazerPedido('X-Burger')">
+                    <p>R$ 20,00</p>
+                    <button onclick="fazerPedido('X-Burger', 20)">
                         Fazer Pedido
                     </button>
                 </div>
 
                 <div class="card">
                     <h3>X-Salada</h3>
-                    <button onclick="fazerPedido('X-Salada')">
+                    <p>R$ 22,00</p>
+                    <button onclick="fazerPedido('X-Salada', 22)">
                         Fazer Pedido
                     </button>
                 </div>
 
                 <div class="card">
                     <h3>X-Bacon</h3>
-                    <button onclick="fazerPedido('X-Bacon')">
+                    <p>R$ 25,00</p>
+                    <button onclick="fazerPedido('X-Bacon', 25)">
                         Fazer Pedido
                     </button>
                 </div>
 
                 <div class="card">
-                    <h3>X-Fango</h3>
-                    <button onclick="fazerPedido('X-Frango')">
+                    <h3>X-Frango</h3>
+                    <p>R$ 23,00</p>
+                    <button onclick="fazerPedido('X-Frango', 23)">
                         Fazer Pedido
                     </button>
-
-
                 </div>
 
                 <div class="card">
                     <h3>X-Egg</h3>
-                    <button onclick="fazerPedido('X-Bacon')">
+                    <p>R$ 21,00</p>
+                    <button onclick="fazerPedido('X-Egg', 21)">
                         Fazer Pedido
                     </button>
                 </div>
 
                 <div class="card">
                     <h3>Refrigerante</h3>
-                    <button onclick="fazerPedido('Refrigerante')">
+                    <p>R$ 8,00</p>
+                    <button onclick="fazerPedido('Refrigerante', 8)">
                         Fazer Pedido
                     </button>
                 </div>
+
             </div>
         </section>
 
         <section class="container">
+            <h2>Observabilidade</h2>
+
             <p id="contador">Total de pedidos: 0</p>
+
+            <p id="faturamento">Faturamento: R$ 0,00</p>
         </section>
 
     </main>
 
     <script src="scripts.js"></script>
+
 </body>
 
 </html>
