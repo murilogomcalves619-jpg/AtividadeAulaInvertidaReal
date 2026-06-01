@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Burger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1> Tech Burger</h1>
+
+    </header>
+
+    <main>
+
+        <section class="container">
+            <h2>Cardápio</h2>
+
+            <div class="produtos">
+                <div class="card">
+                    <h3>X-Burger</h3>
+                    <button onclick="fazerPedido('X-Burger')">
+                        Fazer Pedido
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>X-Salada</h3>
+                    <button onclick="fazerPedido('X-Salada')">
+                        Fazer Pedido
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>X-Bacon</h3>
+                    <button onclick="fazerPedido('X-Bacon')">
+                        Fazer Pedido
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>X-Fango</h3>
+                    <button onclick="fazerPedido('X-Frango')">
+                        Fazer Pedido
+                    </button>
+
+
+                </div>
+
+                <div class="card">
+                    <h3>X-Egg</h3>
+                    <button onclick="fazerPedido('X-Bacon')">
+                        Fazer Pedido
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>Refrigerante</h3>
+                    <button onclick="fazerPedido('Refrigerante')">
+                        Fazer Pedido
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <p id="contador">Total de pedidos: 0</p>
+        </section>
+
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
